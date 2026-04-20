@@ -4,6 +4,7 @@ export const products = [
     name: "Classic White Tee",
     price: 29.99,
     image: "/whiteShirt.svg",
+    alt: "Classic White Tee",
     description:
       "A timeless classic white t-shirt made from premium cotton. Perfect for everyday wear with a comfortable fit that lasts.",
     sizes: ["XS", "S", "M", "L", "XL"],
@@ -23,6 +24,7 @@ export const products = [
     name: "Black Street Tee",
     price: 34.99,
     image: "/whiteShirt.svg",
+    alt: "Black Street Tee",
     description:
       "Urban streetwear essential. This black tee features a modern cut and premium fabric for that street-ready look.",
     sizes: ["XS", "S", "M", "L", "XL"],
@@ -42,6 +44,7 @@ export const products = [
     name: "Red Graphic Tee",
     price: 39.99,
     image: "/whiteShirt.svg",
+    alt: "Red Graphic Tee",
     description:
       "Bold red graphic tee with unique artwork. Stand out from the crowd with this eye-catching piece.",
     sizes: ["S", "M", "L", "XL"],
@@ -60,6 +63,7 @@ export const products = [
     name: "Minimalist Tank",
     price: 24.99,
     image: "/whiteShirt.svg",
+    alt: "Minimalist Tank",
     description:
       "Clean and simple tank top design. Perfect for layering or standalone wear during warmer months.",
     sizes: ["XS", "S", "M", "L"],
@@ -78,6 +82,7 @@ export const products = [
     name: "Oversized Hoodie",
     price: 59.99,
     image: "/whiteShirt.svg",
+    alt: "Oversized Hoodie",
     description:
       "Comfortable oversized hoodie with a relaxed fit. Ideal for casual days and cooler weather.",
     sizes: ["S", "M", "L", "XL", "XXL"],
@@ -97,6 +102,7 @@ export const products = [
     name: "Vintage Wash Tee",
     price: 32.99,
     image: "/whiteShirt.svg",
+    alt: "Vintage Wash Tee",
     description:
       "Pre-washed for that vintage look and feel. This tee has been treated to give it that worn-in appearance.",
     sizes: ["XS", "S", "M", "L", "XL"],
