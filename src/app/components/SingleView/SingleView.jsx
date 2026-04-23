@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export default function SingleView({ product }) {
+export default async function SingleView({ product }) {
   if (!product) {
     return null;
   }
@@ -47,7 +47,7 @@ export default function SingleView({ product }) {
                   Størrelser
                 </h3>
                 <div className="flex flex-wrap gap-3">
-                  {product.sizes.map((size) => (
+                  {product.sizes && product.sizes.map((size) => (
                     <span
                       key={size}
                       className="rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm text-white"
@@ -72,7 +72,7 @@ export default function SingleView({ product }) {
                       </tr>
                     </thead>
                     <tbody>
-                      {product.measurements.map((row) => (
+                      {product.measurements && product.measurements.map((row) => (
                         <tr key={row.size} className="border-t border-white/10">
                           <td className="px-4 py-3">{row.size}</td>
                           <td className="px-4 py-3">{row.chest}</td>

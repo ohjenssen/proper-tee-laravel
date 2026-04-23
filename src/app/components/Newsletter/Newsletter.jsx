@@ -6,6 +6,7 @@ export default function Newsletter(){
     const [showModal, setShowModal] = useState(false);
 
     function handleClick(){
+        console.log('modal')
         setShowModal(!showModal)
     }
 

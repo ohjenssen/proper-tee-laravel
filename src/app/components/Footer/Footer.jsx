@@ -1,4 +1,5 @@
  
+import Newsletter from '../Newsletter/Newsletter';
 import styles from './Footer.module.css';
 import Image from 'next/image';
 
@@ -9,7 +10,7 @@ export default function Footer() {
         <p className={styles.newsletterText}>
           Hold dig informeret med eksklusive opdateringer om kollektionens lancering, personlig kommunikation og de seneste nyheder
         </p>
-        <button className={styles.newsletterBtn}>Tilmeld</button>
+        <Newsletter />
       </div>
 
       <div className={styles.bottom}>

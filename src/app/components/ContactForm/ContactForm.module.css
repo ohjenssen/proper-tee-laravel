@@ -1,0 +1,125 @@
+/* Overlay som dekker hele skjermen og gjør den blurry */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6); 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+    z-index: 9998; /* Rett under modalen */
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Selve modal-boksen */
+.modal {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background-color: #0a0a0a; /* Eller var(--background) */
+    border: 1px solid rgba(212, 63, 63, 0.3);
+    border-radius: 1.5rem;
+    
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -40%) scale(0.9); /* Starter litt lavere og mindre */
+    
+    width: 90%;
+    max-width: 500px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 9999; 
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1); /* Glir på plass i senter */
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+}
+
+.input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 8px 0;
+    color: white;
+    transition: border-color 0.3s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #D43F3F;
+}
+
+.textAreaInput {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    resize: none;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.textAreaInput:focus {
+    outline: none;
+    border-color: #D43F3F;
+}
+
+.signUpBtn {
+    background-color: #D43F3F;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 24px;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.signUpBtn:hover {
+    filter: brightness(1.2);
+}
+
+.signUpBtn:active {
+    transform: scale(0.98);
+}
+
+/* Suksess og animasjon */
+.successMessage {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.loaderBar {
+    height: 3px;
+    background-color: #D43F3F;
+    margin-top: 20px;
+    width: 100%;
+    animation: shrink 4s linear forwards;
+}
+
+@keyframes shrink {
+    from { width: 100%; }
+    to { width: 0%; }
+}
